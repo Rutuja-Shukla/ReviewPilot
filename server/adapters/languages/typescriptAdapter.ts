@@ -46,7 +46,7 @@ export class TypeScriptAdapter implements LanguageAdapter {
         {
           name: 'esbuild',
           available: true,
-          version: '^0.25.0',
+          version: '^0.28.2',
           description: 'High-speed offline TypeScript parser & syntax validator',
           status: 'ACTIVE',
         },
